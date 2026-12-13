@@ -1,0 +1,30 @@
+{
+  "baseline": {
+    "p50_ms": 70.1,
+    "p95_ms": 80.2,
+    "throughput_sps": 8.2,
+    "f1": 0.9332,
+    "size_mb": 431.0
+  },
+  "batched_16": {
+    "p50_ms": 517.1,
+    "p95_ms": 2382.1,
+    "throughput_sps": 17.8,
+    "f1": 0.9332,
+    "size_mb": 431.0
+  },
+  "int8_dynamic": {
+    "p50_ms": 360.9,
+    "p95_ms": 1664.5,
+    "throughput_sps": 15.8,
+    "f1": 0.9263,
+    "size_mb": 176.2
+  },
+  "onnx_ort": {
+    "p50_ms": 606.1,
+    "p95_ms": 3509.7,
+    "throughput_sps": 14.2,
+    "f1": 0.9332,
+    "size_mb": 431.1
+  }
+}

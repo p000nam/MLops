@@ -1,0 +1,5 @@
+ner-opt/ common.py # data loading, prediction, measurement helpers
+run_benchmarks.py # runs every variant, writes results.json
+test_gates.py # pytest quality and performance gates 
+results.json # generated 
+README.md # your results table and notes
